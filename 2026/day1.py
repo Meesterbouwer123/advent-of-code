@@ -20,7 +20,7 @@ for i in range(3):
     print(best, counts[best])
     part1 *= best
     counts[best] = 0
-print(part1)
+print("part 1:", part1)
 
 part2 = 1
 for i in range(3):
@@ -28,4 +28,4 @@ for i in range(3):
     print(best, counts[best])
     part2 *= best
     counts[best] = 0
-print(part2)
+print("part 2:", part2)
